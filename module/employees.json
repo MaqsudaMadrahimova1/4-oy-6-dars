@@ -1,0 +1,10 @@
+[
+    {
+        "id": "25b168b7-45cc-449d-9cf7-0e152e3ce759",
+        "username": "Emma",
+        "email": "emma@example.com",
+        "password": "$2b$08$CEHZwfwzN3wESyGbWKCMVum40adChXn4rEkivcMZugkCm/LvqyCI6",
+        "role": "pharmacist",
+        "status": "active"
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "id": "123e4567-e89b-12d3-a456-426614174000",
+        "name": "Paracetamol",
+        "category": "Painkiller",
+        "price": 1200,
+        "quantity": 50
+    }
+]
